@@ -1,0 +1,24 @@
+# Core scientific stack
+numpy>=1.26,<3
+scipy>=1.11
+pandas>=2.1
+matplotlib>=3.8
+scikit-learn>=1.4
+
+# EEG
+mne>=1.6
+
+# Deep learning
+torch>=2.2
+
+# Explainability
+captum>=0.7
+shap>=0.45
+
+# Dashboard (later phase)
+streamlit>=1.32
+plotly>=5.20
+
+# Development
+pytest>=8.0
+jupyter>=1.0
