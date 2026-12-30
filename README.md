@@ -56,8 +56,7 @@ Model selection and reporting will use the same subject-aware evaluation protoco
 CortexLens/
 ├── data/
 │   └── README.md
-├── notebooks/
-│   └── 01_dataset_exploration.ipynb
+├── pyproject.toml
 ├── src/
 │   └── cortexlens/
 │       ├── __init__.py
@@ -88,9 +87,10 @@ CortexLens/
    !pip install -r requirements.txt
    ```
 
-4. Follow `notebooks/01_dataset_exploration.ipynb` to acquire a small subset of original recordings and inspect annotations before scaling up.
+4. Open your working CortexLens experiment notebook in Google Colab. The active experiment notebook is currently maintained outside this repository; it has not yet been published in the GitHub tree.
+5. Mount Google Drive if your processed dataset is stored there, then verify the dataset path and participant/run metadata before running cells.
 
-The first experiments should use a small, explicit participant subset to validate the pipeline. Do not download all recordings until storage, runtime, and preprocessing have been checked.
+Start with a small, explicit participant subset. Do not download all recordings until storage, runtime, and preprocessing have been checked. Before publishing results, add the notebook (without raw EEG data or private Drive paths) and the exact experiment configuration to this repository.
 
 ## Reproducibility
 
@@ -104,4 +104,4 @@ Record the participant IDs, run numbers, event mapping, filter settings, epoch w
 
 ## Status
 
-**Phase 0 — repository foundation.** Dataset inspection, preprocessing, baselines, deep learning, explainability, and dashboard implementation are planned work; results will be added only after validation.
+**Research implementation in progress.** The public repository currently documents the research question, methodology, evaluation safeguards, and package foundation. Active experiments are being developed in Google Colab, but the reproducible experiment notebook and final result artifacts have not yet been published in this GitHub repository. For that reason, this README does not present performance figures as final results. The next publication step is to add the notebook, configuration, split details, and verified subject-level results while keeping raw EEG recordings and processed data out of Git.
